@@ -14,8 +14,7 @@ A lot of migration demos jump straight to "deploy the app in the cloud" and skip
 
 ## 🗺️ Network Topology
 
-<img width="623" height="369" alt="image" src="https://github.com/user-attachments/assets/bb85888f-0b99-4acf-ba05-0412551a4d7c" />
-
+<img width="1191" height="707" alt="image" src="https://github.com/user-attachments/assets/10fd003a-9bf3-4c54-bb6c-9797fcdb3170" />
 
 The whole environment lives in a single `vpc-test`. `ecs-test01` simulates the on premises source system, running MySQL and Redis locally. Data flows out through DCS (Redis), DRS (MySQL to RDS), and OMS (OBS to OBS) into their managed equivalents, all of which feed into the containerized application running on CCE behind an ELB, with IAM, AOM, LTS, APM, and HSS wrapped around the whole environment for access control and observability.
 
